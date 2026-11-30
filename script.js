@@ -18,9 +18,7 @@ navLinks.querySelectorAll("a").forEach(link => {
 });
 
 const themes = [
-  {
-    "name": "Architect",
-    "bg": "#f4f4f4",
+  {    "bg": "#f4f4f4",
     "surface": "#ffffff",
     "hover": "#e8edf2",
     "text": "#333333",
@@ -29,13 +27,11 @@ const themes = [
     "accent": "#2879a8",
     "light": "#1e5d83",
     "nav": "rgba(244,244,244,.95)",
-    "body": "Arial, sans-serif",
-    "heading": "Arial, sans-serif",
+    "body": "'DM Sans', sans-serif",
+    "heading": "'Space Grotesk', sans-serif",
     "button": "#ffffff"
   },
-  {
-    "name": "Cayman",
-    "bg": "#eff7f5",
+  {    "bg": "#eff7f5",
     "surface": "#ffffff",
     "hover": "#e1f0ec",
     "text": "#34495e",
@@ -44,13 +40,11 @@ const themes = [
     "accent": "#159957",
     "light": "#087a65",
     "nav": "rgba(239,247,245,.95)",
-    "body": "Arial, sans-serif",
-    "heading": "Arial, sans-serif",
+    "body": "'Nunito', sans-serif",
+    "heading": "'Lato', sans-serif",
     "button": "#ffffff"
   },
-  {
-    "name": "Dinky",
-    "bg": "#f7f7f7",
+  {    "bg": "#f7f7f7",
     "surface": "#ffffff",
     "hover": "#eeeeee",
     "text": "#333333",
@@ -59,13 +53,11 @@ const themes = [
     "accent": "#4183c4",
     "light": "#286090",
     "nav": "rgba(247,247,247,.95)",
-    "body": "Arial, sans-serif",
-    "heading": "Arial, sans-serif",
+    "body": "'Lato', sans-serif",
+    "heading": "'Nunito', sans-serif",
     "button": "#ffffff"
   },
-  {
-    "name": "Hacker",
-    "bg": "#0b0f0b",
+  {    "bg": "#0b0f0b",
     "surface": "#111a11",
     "hover": "#1a281a",
     "text": "#b7f7b7",
@@ -74,13 +66,11 @@ const themes = [
     "accent": "#00ff41",
     "light": "#8cff8c",
     "nav": "rgba(11,15,11,.96)",
-    "body": "monospace",
-    "heading": "monospace",
+    "body": "'IBM Plex Mono', monospace",
+    "heading": "'Courier Prime', monospace",
     "button": "#071007"
   },
-  {
-    "name": "Leap Day",
-    "bg": "#f4f7fb",
+  {    "bg": "#f4f7fb",
     "surface": "#ffffff",
     "hover": "#e9eef7",
     "text": "#34495e",
@@ -89,13 +79,11 @@ const themes = [
     "accent": "#2879b9",
     "light": "#d64b4b",
     "nav": "rgba(244,247,251,.95)",
-    "body": "Arial, sans-serif",
-    "heading": "Arial, sans-serif",
+    "body": "'Poppins', sans-serif",
+    "heading": "'Montserrat', sans-serif",
     "button": "#ffffff"
   },
-  {
-    "name": "Merlot",
-    "bg": "#24171f",
+  {    "bg": "#24171f",
     "surface": "#33212c",
     "hover": "#452a39",
     "text": "#f6eaf0",
@@ -104,13 +92,11 @@ const themes = [
     "accent": "#b64c70",
     "light": "#e18aa5",
     "nav": "rgba(36,23,31,.96)",
-    "body": "Georgia, serif",
-    "heading": "Georgia, serif",
+    "body": "'Playfair Display', serif",
+    "heading": "'Lora', serif",
     "button": "#fff4f7"
   },
-  {
-    "name": "Midnight",
-    "bg": "#121b2b",
+  {    "bg": "#121b2b",
     "surface": "#1b2940",
     "hover": "#263a59",
     "text": "#e7edf8",
@@ -119,13 +105,11 @@ const themes = [
     "accent": "#4da6d9",
     "light": "#91d5ff",
     "nav": "rgba(18,27,43,.96)",
-    "body": "Arial, sans-serif",
-    "heading": "Arial, sans-serif",
+    "body": "'Outfit', sans-serif",
+    "heading": "'DM Sans', sans-serif",
     "button": "#071522"
   },
-  {
-    "name": "Minima",
-    "bg": "#ffffff",
+  {    "bg": "#ffffff",
     "surface": "#f7f7f7",
     "hover": "#eeeeee",
     "text": "#424242",
@@ -134,13 +118,11 @@ const themes = [
     "accent": "#2a7ae2",
     "light": "#1756a9",
     "nav": "rgba(255,255,255,.96)",
-    "body": "Georgia, serif",
-    "heading": "Arial, sans-serif",
+    "body": "'Lora', serif",
+    "heading": "'Merriweather', serif",
     "button": "#ffffff"
   },
-  {
-    "name": "Minimal",
-    "bg": "#fafafa",
+  {    "bg": "#fafafa",
     "surface": "#ffffff",
     "hover": "#f0f0f0",
     "text": "#333333",
@@ -149,13 +131,11 @@ const themes = [
     "accent": "#6b8e73",
     "light": "#42694c",
     "nav": "rgba(250,250,250,.96)",
-    "body": "Arial, sans-serif",
-    "heading": "Arial, sans-serif",
+    "body": "'Montserrat', sans-serif",
+    "heading": "'Raleway', sans-serif",
     "button": "#ffffff"
   },
-  {
-    "name": "Modernist",
-    "bg": "#f2f2f2",
+  {    "bg": "#f2f2f2",
     "surface": "#ffffff",
     "hover": "#e8e8e8",
     "text": "#333333",
@@ -164,13 +144,11 @@ const themes = [
     "accent": "#2879a8",
     "light": "#185b80",
     "nav": "rgba(242,242,242,.96)",
-    "body": "Arial, sans-serif",
-    "heading": "Arial, sans-serif",
+    "body": "'Raleway', sans-serif",
+    "heading": "'Poppins', sans-serif",
     "button": "#ffffff"
   },
-  {
-    "name": "Slate",
-    "bg": "#272b31",
+  {    "bg": "#272b31",
     "surface": "#343a43",
     "hover": "#414955",
     "text": "#f0f2f5",
@@ -179,13 +157,11 @@ const themes = [
     "accent": "#6b9fc9",
     "light": "#a9d2f2",
     "nav": "rgba(39,43,49,.96)",
-    "body": "Arial, sans-serif",
-    "heading": "Arial, sans-serif",
+    "body": "'Roboto Slab', serif",
+    "heading": "'Lato', sans-serif",
     "button": "#15191e"
   },
-  {
-    "name": "Tactile",
-    "bg": "#f3eee5",
+  {    "bg": "#f3eee5",
     "surface": "#fffaf1",
     "hover": "#eee3d2",
     "text": "#433b32",
@@ -194,13 +170,11 @@ const themes = [
     "accent": "#a66a3f",
     "light": "#754526",
     "nav": "rgba(243,238,229,.96)",
-    "body": "Georgia, serif",
-    "heading": "Georgia, serif",
+    "body": "'Merriweather', serif",
+    "heading": "'Playfair Display', serif",
     "button": "#fffaf1"
   },
-  {
-    "name": "Time Machine",
-    "bg": "#101b16",
+  {    "bg": "#101b16",
     "surface": "#1b2c22",
     "hover": "#294332",
     "text": "#e2f1e5",
@@ -209,8 +183,8 @@ const themes = [
     "accent": "#7cbd68",
     "light": "#b1e59b",
     "nav": "rgba(16,27,22,.96)",
-    "body": "monospace",
-    "heading": "monospace",
+    "body": "'Courier Prime', monospace",
+    "heading": "'IBM Plex Mono', monospace",
     "button": "#101b16"
   }
 ];
@@ -236,9 +210,9 @@ function applyTheme(index) {
     "--button-text": theme.button
   };
   Object.entries(variables).forEach(([name, value]) => root.style.setProperty(name, value));
-  themeButton.textContent = "🎨 " + theme.name;
-  themeButton.setAttribute("aria-label", "Current theme: " + theme.name + ". Click to change theme.");
-  themeButton.title = theme.name + " theme — click for the next theme";
+  themeButton.textContent = "🎨 Change theme";
+  themeButton.setAttribute("aria-label", "Change website theme");
+  themeButton.title = "Click to switch to the next theme";
 }
 
 themeButton.addEventListener("click", () => applyTheme(themeIndex + 1));
