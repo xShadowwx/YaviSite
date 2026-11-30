@@ -3,113 +3,82 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#090d1f">
-  <meta name="description" content="A little corner of the internet all about Yavi.">
-  <title>Yavi's World ✦</title>
+  <meta name="description" content="A simple personal website about Yavi.">
+  <title>Yavi | Personal Website</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
   <script src="script.js" defer></script>
 </head>
 <body>
-  <div class="page-glow glow-one"></div>
-  <div class="page-glow glow-two"></div>
-  <div class="scroll-progress" id="scrollProgress"></div>
-
   <nav class="navbar">
-    <a class="brand" href="#home" aria-label="Yavi home"><span class="brand-mark">Y</span><span>yavi<span class="brand-dot">.</span></span></a>
+    <a class="brand" href="#home">Yavi<span>.</span></a>
     <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
     <div class="nav-links" id="navLinks">
+      <a href="#home">Home</a>
       <a href="#about">About</a>
-      <a href="#interests">Interests</a>
+      <a href="#hobbies">Hobbies</a>
       <a href="#favorites">Favorites</a>
-      <a href="#fun">Fun zone</a>
     </div>
-    <button class="theme-button" id="themeButton" type="button"><span>✦</span> Change vibe</button>
   </nav>
 
   <main>
     <header class="hero" id="home">
       <div class="hero-copy reveal">
-        <div class="eyebrow"><span class="status-dot"></span> WELCOME TO MY CORNER OF THE INTERNET</div>
-        <h1>Hey, I'm <span class="gradient-text">Yavi.</span><br>What's up? <span class="wave">✌️</span></h1>
-        <p class="hero-description">A little website about me, the things I enjoy, and whatever I'm into lately. Take a look around!</p>
-        <div class="hero-actions">
-          <a class="button button-primary" href="#about">Explore my world <span>↗</span></a>
-          <button class="button button-ghost" id="surpriseButton" type="button">Surprise me ✨</button>
-        </div>
-        <div class="hero-meta"><span>📍 Somewhere on the internet</span><span>✦ Grade 9</span><span>☁️ Just vibing</span></div>
+        <p class="eyebrow">PERSONAL WEBSITE</p>
+        <h1>Hi, I'm <span>Yavi.</span></h1>
+        <p class="hero-description">I'm a Grade 9 student. This website is a little introduction to me and some of the things I enjoy.</p>
+        <a class="button" href="#about">About me <span>↓</span></a>
       </div>
-      <div class="hero-art reveal" aria-label="Decorative illustration">
-        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
-        <div class="hero-card">
-          <div class="hero-card-top"><span>✦ MY WORLD</span><span class="tiny-live">● ONLINE</span></div>
-          <div class="hero-emoji">🪩</div>
-          <div class="hero-card-title">Good vibes<br>only.</div>
-          <div class="hero-card-bottom"><span>CREATED BY YAVI</span><span>2026 ✦</span></div>
-        </div>
-        <span class="float-chip chip-one">🎮 gamer mode</span>
-        <span class="float-chip chip-two">🏸 let's play!</span>
-        <span class="sparkle sparkle-one">✦</span><span class="sparkle sparkle-two">✧</span>
+      <div class="hero-art reveal" aria-hidden="true">
+        <div class="initial-card"><span>Y</span></div>
       </div>
     </header>
 
-    <section class="section about-section" id="about">
-      <div class="section-heading reveal"><span class="section-kicker">01 / THE INTRO</span><h2>A bit <span class="gradient-text">about me.</span></h2><p>Not a whole biography. Just the basics.</p></div>
-      <div class="about-grid">
-        <article class="about-card glass-card reveal">
-          <div class="about-icon">👋</div><h3>Hey there!</h3>
-          <p>I'm Yavi, a Grade 9 student who likes trying things, learning new stuff, and spending time with friends. This is my little space to share some of what makes me, me.</p>
-          <div class="tag-row"><span class="tag">Curious</span><span class="tag">Creative</span><span class="tag">Always learning</span></div>
-        </article>
-        <div class="mini-grid">
-          <article class="mini-card reveal"><span>🎯</span><div><strong>Right now</strong><small>School, hobbies & new ideas</small></div></article>
-          <article class="mini-card reveal"><span>🎧</span><div><strong>My soundtrack</strong><small>Music for every mood</small></div></article>
-          <article class="mini-card reveal"><span>🕹️</span><div><strong>Free time</strong><small>Games, sports & friends</small></div></article>
-          <article class="mini-card reveal"><span>💡</span><div><strong>My mindset</strong><small>Keep improving, keep going</small></div></article>
-        </div>
+    <section class="section" id="about">
+      <div class="section-heading reveal">
+        <p class="eyebrow">01 / ABOUT</p>
+        <h2>About me</h2>
+      </div>
+      <div class="about-card reveal">
+        <p>Hi! I'm Yavi and I'm in Grade 9. I enjoy playing badminton, spending time with my friends, listening to music, and playing video games.</p>
       </div>
     </section>
 
-    <section class="section" id="interests">
-      <div class="section-heading reveal"><span class="section-kicker">02 / WHAT I'M INTO</span><h2>Things I <span class="gradient-text">enjoy.</span></h2><p>Tap a card to learn a little more.</p></div>
-      <div class="interest-grid">
-        <button class="interest-card reveal" data-topic="badminton"><span class="interest-number">01</span><span class="interest-emoji">🏸</span><h3>Badminton</h3><p>Fast rallies and good games.</p><span class="card-link">More about this <b>↗</b></span></button>
-        <button class="interest-card reveal" data-topic="gaming"><span class="interest-number">02</span><span class="interest-emoji">🎮</span><h3>Gaming</h3><p>Playing, exploring and building.</p><span class="card-link">More about this <b>↗</b></span></button>
-        <button class="interest-card reveal" data-topic="music"><span class="interest-number">03</span><span class="interest-emoji">🎵</span><h3>Music</h3><p>A song for every kind of day.</p><span class="card-link">More about this <b>↗</b></span></button>
-        <button class="interest-card reveal" data-topic="friends"><span class="interest-number">04</span><span class="interest-emoji">🫶</span><h3>Friends</h3><p>Making memories and having fun.</p><span class="card-link">More about this <b>↗</b></span></button>
-        <button class="interest-card reveal" data-topic="piano"><span class="interest-number">05</span><span class="interest-emoji">🎹</span><h3>Keyboard</h3><p>Learning songs, one note at a time.</p><span class="card-link">More about this <b>↗</b></span></button>
-        <button class="interest-card extra-card reveal" data-topic="creative"><span class="interest-number">06</span><span class="interest-emoji">💻</span><h3>Creating</h3><p>Making ideas into something real.</p><span class="card-link">More about this <b>↗</b></span></button>
+    <section class="section" id="hobbies">
+      <div class="section-heading reveal">
+        <p class="eyebrow">02 / HOBBIES</p>
+        <h2>What I enjoy</h2>
+      </div>
+      <div class="card-grid">
+        <article class="info-card reveal"><span class="card-icon">🏸</span><h3>Badminton</h3><p>I enjoy playing badminton and improving my skills.</p></article>
+        <article class="info-card reveal"><span class="card-icon">🎮</span><h3>Video games</h3><p>I like playing games in my free time.</p></article>
+        <article class="info-card reveal"><span class="card-icon">🎵</span><h3>Music</h3><p>I enjoy listening to music.</p></article>
+        <article class="info-card reveal"><span class="card-icon">🧑‍🤝‍🧑</span><h3>Friends</h3><p>I like hanging out and spending time with my friends.</p></article>
+        <article class="info-card reveal"><span class="card-icon">🎹</span><h3>Keyboard</h3><p>I'm learning to play songs on the keyboard.</p></article>
+        <article class="info-card reveal"><span class="card-icon">💻</span><h3>Coding</h3><p>I like making projects and learning how websites work.</p></article>
       </div>
     </section>
 
-    <section class="section favorites-section" id="favorites">
-      <div class="section-heading reveal"><span class="section-kicker">03 / THE FAVOURITES</span><h2>Current <span class="gradient-text">favourites.</span></h2><p>A few things that deserve a spot on the list.</p></div>
-      <div class="favorite-grid">
-        <div class="favorite-tile reveal"><span>🍕</span><small>FOOD</small><strong>Pizza</strong></div>
-        <div class="favorite-tile reveal"><span>🎧</span><small>ESSENTIAL</small><strong>Music</strong></div>
-        <div class="favorite-tile reveal"><span>🎮</span><small>PASTIME</small><strong>Video games</strong></div>
-        <div class="favorite-tile reveal"><span>🏸</span><small>ACTIVITY</small><strong>Badminton</strong></div>
+    <section class="section" id="favorites">
+      <div class="section-heading reveal">
+        <p class="eyebrow">03 / FAVORITES</p>
+        <h2>Some of my favorites</h2>
       </div>
-    </section>
-
-    <section class="fun-section section" id="fun">
-      <div class="fun-panel reveal">
-        <div><span class="section-kicker">04 / YOUR TURN</span><h2>Make this page<br><span class="gradient-text">a little more fun.</span></h2><p>Drop a like if you made it this far. You can also hit the surprise button for a random fact!</p></div>
-        <div class="fun-actions"><button class="button button-primary like-button" id="likeButton" type="button">♡ Like this page <span id="likeCount">0</span></button><p class="like-note" id="likeNote" aria-live="polite">No pressure. Just good vibes.</p></div>
+      <div class="favorites-grid">
+        <div class="favorite-card reveal"><span>🍕</span><div><small>FOOD</small><strong>Pizza</strong></div></div>
+        <div class="favorite-card reveal"><span>🎧</span><div><small>LISTENING</small><strong>Music</strong></div></div>
+        <div class="favorite-card reveal"><span>🎮</span><div><small>FREE TIME</small><strong>Video games</strong></div></div>
+        <div class="favorite-card reveal"><span>🏸</span><div><small>SPORT</small><strong>Badminton</strong></div></div>
       </div>
     </section>
   </main>
 
-  <footer class="footer"><a class="brand" href="#home"><span class="brand-mark">Y</span><span>yavi<span class="brand-dot">.</span></span></a><p>Made with ☕, music & a little bit of code.</p><a class="back-top" href="#home">Back to top ↑</a><small>© <span id="year"></span> Yavi. All good vibes reserved.</small></footer>
-
-  <div class="modal-backdrop" id="modalBackdrop" hidden>
-    <section class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
-      <button class="modal-close" id="modalClose" aria-label="Close">×</button>
-      <div class="modal-emoji" id="modalEmoji">🏸</div><span class="section-kicker">A LITTLE MORE ABOUT IT</span><h2 id="modalTitle">Badminton</h2><p id="modalText"></p><button class="button button-primary" id="modalDone" type="button">Cool, got it!</button>
-    </section>
-  </div>
-  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <footer class="footer">
+    <a class="brand" href="#home">Yavi<span>.</span></a>
+    <p>Made by Yavi.</p>
+    <a class="back-top" href="#home">Back to top ↑</a>
+  </footer>
 </body>
 </html>
