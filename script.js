@@ -355,7 +355,33 @@ function applyTheme(index) {
   themeButton.title = "Click to switch to the next theme";
 }
 
+const cycleThemesButton = document.getElementById("cycleThemesButton");
+
 themeButton.addEventListener("click", () => applyTheme(themeIndex + 1));
+
+cycleThemesButton.addEventListener("click", () => {
+  if (cycleThemesButton.disabled) return;
+
+  const totalChanges = themes.length * 5;
+  let changesMade = 0;
+
+  cycleThemesButton.disabled = true;
+  themeButton.disabled = true;
+  cycleThemesButton.textContent = "✨ Cycling...";
+
+  const cycleTimer = setInterval(() => {
+    applyTheme(themeIndex + 1);
+    changesMade += 1;
+
+    if (changesMade >= totalChanges) {
+      clearInterval(cycleTimer);
+      cycleThemesButton.disabled = false;
+      themeButton.disabled = false;
+      cycleThemesButton.textContent = "✨ Cycle 5x";
+    }
+  }, 180);
+});
+
 applyTheme(0);
 
 const revealItems = document.querySelectorAll(".reveal");
